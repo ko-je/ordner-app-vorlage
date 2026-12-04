@@ -1,0 +1,11 @@
+{
+  "name": "ordner-app-vorlage",
+  "owner": { "name": "ko-je" },
+  "plugins": [
+    {
+      "name": "ordner-app",
+      "source": "./",
+      "description": "Programme nach dem Ordner-Prinzip planen und aus der Vorlage entwickeln."
+    }
+  ]
+}

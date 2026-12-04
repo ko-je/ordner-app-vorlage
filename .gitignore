@@ -1,0 +1,11 @@
+node_modules/
+out/
+dist/
+*.swp
+.DS_Store
+# Echte Daten gehören nie ins Repo, nur der erfundene Demo-Ordner
+vault/
+*.vault/
+
+# Lokale Einstellungen für Claude Code
+.claude/settings.local.json

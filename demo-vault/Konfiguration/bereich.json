@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "bereichId": "ber-demo2026vorlage",
+  "name": "Demo-Arbeitsbereich",
+  "rollen": [
+    { "id": "leitung", "titel": "Leitung" },
+    { "id": "mitarbeit", "titel": "Mitarbeit" }
+  ],
+  "personen": [
+    { "id": "per-anna", "name": "Anna Beispiel", "email": "anna@beispiel.de", "rollen": ["leitung"] },
+    { "id": "per-ben", "name": "Ben Muster", "email": "ben@beispiel.de", "rollen": ["mitarbeit"] },
+    { "id": "per-clara", "name": "Clara Probe", "rollen": ["mitarbeit", "leitung"] }
+  ],
+  "module": [
+    { "id": "kontakte", "aktiv": true, "ordner": "Kontakte", "zugriff": ["per-anna", "per-clara"] },
+    { "id": "aufgaben", "aktiv": true, "ordner": "Aufgaben", "zugriff": "alle" }
+  ],
+  "einstellungen": {}
+}
